@@ -1,0 +1,20 @@
+{
+  "name": "personal_assistant_mcp",
+  "version": "0.1.0",
+  "description": "MCP server wrapping the personal_assistant REST APIs",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "NODE_ENV=development node src/index.js"
+  },
+  "dependencies": {
+    "fastmcp": "^0.6.2",
+    "zod": "^3.23.8",
+    "dotenv": "^17.2.2",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
